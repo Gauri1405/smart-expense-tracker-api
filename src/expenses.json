@@ -1,0 +1,23 @@
+[
+  {
+    "id": "5bafdf44-11d1-4eba-94d6-f98155f82ca5",
+    "title": "Book",
+    "amount": 500,
+    "category": "Education",
+    "date": "2026-07-31"
+  },
+  {
+    "id": "0e9ceb6e-b2eb-4969-8a2b-e7fd4b8ed7b5",
+    "title": "Book",
+    "amount": 500,
+    "category": "Education",
+    "date": "2026-07-31"
+  },
+  {
+    "id": "840b3aa8-ebf0-483a-b3ff-f4da094322a3",
+    "title": "Book",
+    "amount": 500,
+    "category": "Education",
+    "date": "2026-07-31"
+  }
+]
